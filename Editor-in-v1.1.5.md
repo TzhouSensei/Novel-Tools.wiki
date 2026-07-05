@@ -1,4 +1,8 @@
-# This is the wiki for 1.1.5 MDT Editor Epub export change
+# How to Export EPUB (v1.1.5)
+
+This feature allows you to export your MDT project into a standard EPUB package in the v1.1.5 and after,
+
+You can customize metadata, cover images, genres, descriptions, and the Table of Contents before generating the final EPUB(replaced old version because the metadata & other in the mdt-editor page).
 
 ## Step 1: Export Base Files
 Once exported, the tool will generate a **ZIP file** containing the source chapter files inside.
