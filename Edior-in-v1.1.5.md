@@ -53,17 +53,17 @@ Information:
 
 <img width="661" height="888" alt="image" src="https://github.com/user-attachments/assets/a9c47997-0174-49b2-b444-94dacb649ba7" />
 
-Add the zip file have the configuration file after export
+Add the ZIP file that has the configuration file after export
 
-If after import zip file and progress display this, that is ready:
+Once the ZIP file is imported, if the progress bar displays as follows, it is ready:
 
 <img width="678" height="76" alt="image" src="https://github.com/user-attachments/assets/3e03b5bd-93bc-46ed-b3d4-6d0f09bb23a8" />
 
-### Preview with the blank configuration file:
+### Preview with a blank configuration file:
 
 <img width="661" height="635" alt="image" src="https://github.com/user-attachments/assets/c6802263-6d7e-4e86-924e-4907d691a2b3" />
 
-### Preview with the Coniguration File Information:
+### Preview with the Configuration File Information:
 
 <img width="654" height="346" alt="image" src="https://github.com/user-attachments/assets/06db21f0-06f7-4d5c-8d35-33114be43614" />
 
@@ -75,6 +75,6 @@ Click Generate EPUB->Export EPUB to download the EPUB file
 
 [configuration_template.json](https://github.com/user-attachments/files/29667366/configuration_template.json)
 
-For the template manual edit, install this file and config it manually.
+For the template manual edit, download this file and configure it manually.
 
 Note:If install manually, you need add file manually(cover image,folder,......)
