@@ -1,15 +1,14 @@
 # This is the wiki for 1.1.5 MDT Editor Epub export change
 
-### Step 1:
+## Step 1: Export Base Files
+Once exported, the tool will generate a **ZIP file** containing the source chapter files inside.
+
 <img width="934" height="909" alt="image" src="https://github.com/user-attachments/assets/43f9f601-8adf-48e5-9756-79eeca929ed7" />
 
-After export, it'll export a zip file with chapter file inside
-
-### Step 2:
+## Step 2: Configure the Options
+After choosing the **Creation Tool**, click on the **Configuration** option.
 
 <img width="682" height="307" alt="image" src="https://github.com/user-attachments/assets/c4e2a2fa-c6e3-499f-bf07-87fc2abe9956" />
-
-After choosing Creation Tool, click the configuration option
 
 Preview:
 
@@ -19,43 +18,32 @@ Template:
 
 <img width="713" height="913" alt="image" src="https://github.com/user-attachments/assets/0fcc499b-b932-4049-878a-8924a1f9eed1" />
 
-Information:
+### Interface Guide:
 
-"Tạo mới từ template gốc":Create template file with full menu at template
+| UI Field / Button | Description |
+| :--- | :--- |
+| **"Tạo mới từ template gốc"** | Create a template file with a full menu based on the original template. |
+| **"Xuất file configuration.json" / "xuất file sách (ZIP)"** | Export options: either export the configuration file only (requires manual import to the ZIP later) or export everything bundled in a ZIP file. |
+| **"Chọn ảnh bìa mới"** | Select a new Cover Image for the ZIP/EPUB. |
+| **"Thêm_something"** | Add data entries to the configuration file. |
+| **"Xoá"** | Delete selected data entries. |
+| **"TOC Name"** | • **Folder field:** Must strictly match both the folder name and key folder name.<br>• **"Tên hiển thị" field:** The display name for that sub-ToC. |
+| **"Tên thể loại"** | Input one genre per line. Click **"Thêm thể loại"** to add. |
+| **"Nội dung giới thiệu"** | The description/synopsis of the EPUB. Click **"Thêm dòng mô tả"** to add a new description line. |
+| **"Generate_in_Book"** | Add 1–3 sub-options (ToC / Cover / Desc). Click **"Thêm Generate"** to apply. |
+| **"Custom ToC"** | Toggle **ON** to enable advanced options if you want to export using a custom index. |
+| **"Key hiển thị"** | The display name for the custom ToC. |
+| **"File location"** | The target destination path of the `.xhtml` or `.html` file. |
+| **"Thêm chapter"** | Add a custom index chapter. |
+| **"Thêm ToC Block"** | Add a custom folder block. |
 
-"Xuất file configuration.json"/"xuất file sách (ZIP)":Option to export(configuration only(import manually to the zip or export with the zip
-
-"Chọn ảnh bìa mới":Pick the Cover Image for the Zip
-
-"Thêm_something" button: add the data for the configuration file
-
-"Xoá": Delete the data
-
-"TOC Name":The Folder field is the name of folder(must be matched the folder name and key folder name), the "Tên hiển thị" field is display name of that sub-ToC
-
-"Tên thể loại": One genre per line,click "thêm thể loại" too add genre
-
-"Nội dung giới thiệu": The Description of the EPUB,click "Thêm dòng mô tả" to add description line
-
-"Generate_in_Book": Add 1-3 sub option(ToC/Cover/Desc),click "Thêm Generate" to add the option
-
-"Custom ToC": Enable to turn on this option(advanced option,if you want to export with your custom index,you can turn on this options.
-
-"Key hiển thị": The display name of the custom ToC
-
-"file location": The destination of the xhtml/html file
-
-"thêm chapter": Add the custom index chapter
-
-"Thêm ToC Block": Add the custom folder
-
-### Step 3:
+## Step 3: Import and Generate EPUB
 
 <img width="661" height="888" alt="image" src="https://github.com/user-attachments/assets/a9c47997-0174-49b2-b444-94dacb649ba7" />
 
-Add the ZIP file that has the configuration file after export
+1. Upload the ZIP file that contains the exported configuration file.
 
-Once the ZIP file is imported, if the progress bar displays as follows, it is ready:
+2. After importing the ZIP file, check the progress. If it looks like the previews below, it is ready:
 
 <img width="678" height="76" alt="image" src="https://github.com/user-attachments/assets/3e03b5bd-93bc-46ed-b3d4-6d0f09bb23a8" />
 
@@ -67,14 +55,11 @@ Once the ZIP file is imported, if the progress bar displays as follows, it is re
 
 <img width="654" height="346" alt="image" src="https://github.com/user-attachments/assets/06db21f0-06f7-4d5c-8d35-33114be43614" />
 
-After import,scroll to end of page,that will display like this:
+3. Scroll to the end of the page, where the following options will be displayed:
 
 <img width="1302" height="405" alt="image" src="https://github.com/user-attachments/assets/8a2cbbb5-e947-4c74-bc7d-016f2fb1179f" />
 
-Click Generate EPUB->Export EPUB to download the EPUB file
+4. Click **Generate EPUB** ➔ **Export EPUB** to download your final EPUB file.
 
-[configuration_template.json](https://github.com/user-attachments/files/29667366/configuration_template.json)
-
-For the template manual edit, download this file and configure it manually.
-
-Note:If install manually, you need add file manually(cover image,folder,......)
+📁 **Manual Configuration (`configuration_template.json`): [Download here](https://github.com/user-attachments/files/29667366/configuration_template.json)**
+> If you prefer manual editing, download this file and configure it using a text editor. *Note: You will need to add all files (cover images, folders, etc.) manually into the package.*
