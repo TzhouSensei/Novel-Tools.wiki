@@ -139,7 +139,7 @@ Changes are kept in browser storage for the current browser profile.
 ### 5.1 Open content
 
 1. Open MDT Editor.
-2. Choose an EPUB or TXT source.
+2. Choose an TXT source.
 3. Wait for the editor to load the content.
 4. Select the chapter or document section to edit.
 5. Review the rendered preview before saving.
